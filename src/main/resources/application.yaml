@@ -1,6 +1,6 @@
 spring:
   application:
-    name: echo
+    name: echo-boot
   main:
     web-application-type: none
     banner-mode: off

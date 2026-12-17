@@ -1,10 +1,10 @@
-FROM public.ecr.aws/docker/library/eclipse-temurin:24 AS builder
+FROM public.ecr.aws/docker/library/eclipse-temurin:25 AS builder
 
 WORKDIR /app
 COPY . .
 RUN ./build.sh
 
-FROM public.ecr.aws/docker/library/eclipse-temurin:24-jre-alpine
+FROM public.ecr.aws/docker/library/eclipse-temurin:25-jre-alpine
 
 WORKDIR /app
 COPY --from=builder /app/build build
